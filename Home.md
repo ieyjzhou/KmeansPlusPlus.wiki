@@ -1,6 +1,6 @@
 Welcome to the KmeansPlusPlus wiki!
 # KmeansPlusPlus
-## # k-means++: a C++ version implement
+## # k-means++: a C++ implementation
 k-means++ clustering a classification of data, so that points assigned to the same cluster are similar. 
 It is identical to the K-means algorithm, except for the selection of initial conditions. 
 I implement k-means++ clustering algorithm by using C++. The implemented open source code can be used freely. 
